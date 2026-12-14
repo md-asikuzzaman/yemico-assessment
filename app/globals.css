@@ -2,10 +2,37 @@
 
 :root {
   --card-bg: #ffc107;
-  --card-border: #adff2f;
 }
 
 @theme inline {
   --color-card-bg: var(--card-bg);
-  --color-card-border: var(--card-border);
+}
+
+.product-swiper .swiper-button-prev,
+.product-swiper .swiper-button-next {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--card-bg);
+}
+
+.product-swiper .swiper-button-prev::after,
+.product-swiper .swiper-button-next::after {
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.product-swiper .swiper-pagination-bullet {
+  width: 7px !important;
+  height: 7px !important;
+  background: var(--card-bg) !important;
+  opacity: 0.35;
+  transition: all 200ms ease;
+}
+
+.product-swiper .swiper-pagination-bullet-active {
+  width: 20px !important;
+  border-radius: 999px;
+  background: var(--card-bg) !important;
+  opacity: 1;
 }
